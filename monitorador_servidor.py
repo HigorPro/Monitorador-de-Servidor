@@ -22,8 +22,9 @@ class Servidor:
 # --- USO DO CÓDIGO ---
 
 # 1. Cria o objeto com o IP que o Davi passou
-servidor_do_projeto = Servidor("172.16.50.1")
+servidor_do_projeto = Servidor("")
 
 # 2. Chama o método para testar
 print("Testando conexão...")
 servidor_do_projeto.verificar_status()
+
